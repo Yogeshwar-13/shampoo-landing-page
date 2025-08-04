@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PureShine Hair Care - Naturally Beautiful Hair</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__brand">
+                <h2 class="nav__logo">PureShine</h2>
+            </div>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#products" class="nav__link">Products</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#ingredients" class="nav__link">Ingredients</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                <button class="btn btn--primary nav__cta">Contact Us</button>
+            </div>
+            <div class="nav__toggle" id="nav-toggle">
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero__container container">
+            <div class="hero__content">
+                <h1 class="hero__title">Discover Your Hair's Natural Beauty</h1>
+                <p class="hero__subtitle">Premium shampoos crafted with organic ingredients for healthier, shinier hair</p>
+                <button class="btn btn--primary hero__cta">Learn More</button>
+            </div>
+            <div class="hero__image">
+                <div class="hero__image-placeholder"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">About PureShine</h2>
+                <p class="section__description">For over a decade, PureShine Hair Care has been dedicated to creating exceptional hair care products using the finest natural ingredients. Our commitment to sustainability and quality has made us a trusted name in premium hair care.</p>
+            </div>
+            <div class="about__values">
+                <div class="value-card">
+                    <div class="value-card__icon">🌿</div>
+                    <h3 class="value-card__title">Natural Ingredients</h3>
+                    <p class="value-card__description">100% organic and sustainably sourced</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-card__icon">🧪</div>
+                    <h3 class="value-card__title">Expert Formulation</h3>
+                    <p class="value-card__description">Developed by hair care professionals</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-card__icon">🐰</div>
+                    <h3 class="value-card__title">Cruelty-Free</h3>
+                    <p class="value-card__description">Never tested on animals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Our Product Range</h2>
+                <p class="section__description">Discover our premium collection of natural shampoos, each crafted for specific hair needs</p>
+            </div>
+            <div class="products__grid" id="products-grid">
+                <!-- Products will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingredients Section -->
+    <section class="ingredients" id="ingredients">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">Natural Ingredients</h2>
+                <p class="section__description">We carefully select the finest natural ingredients for maximum effectiveness</p>
+            </div>
+            <div class="ingredients__grid" id="ingredients-grid">
+                <!-- Ingredients will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">What Our Customers Say</h2>
+                <p class="section__description">Real results from real customers</p>
+            </div>
+            <div class="testimonials__grid" id="testimonials-grid">
+                <!-- Testimonials will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact__container">
+                <div class="contact__info">
+                    <h2 class="section__title">Get In Touch</h2>
+                    <p class="section__description">Have questions about our products? We'd love to hear from you!</p>
+                    <div class="contact__details">
+                        <div class="contact__item">
+                            <span class="contact__icon">📧</span>
+                            <span class="contact__text">hello@pureshinecare.com</span>
+                        </div>
+                        <div class="contact__item">
+                            <span class="contact__icon">📞</span>
+                            <span class="contact__text">+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact__item">
+                            <span class="contact__icon">📍</span>
+                            <span class="contact__text">123 Beauty Lane, Los Angeles, CA 90210</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact__form-container">
+                    <form class="contact__form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                            <span class="form-error" id="name-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                            <span class="form-error" id="email-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subject</label>
+                            <select id="subject" name="subject" class="form-control" required>
+                                <option value="">Select a subject</option>
+                                <option value="product-inquiry">Product Inquiry</option>
+                                <option value="general-question">General Question</option>
+                                <option value="partnership">Partnership</option>
+                                <option value="feedback">Feedback</option>
+                            </select>
+                            <span class="form-error" id="subject-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                            <span class="form-error" id="message-error"></span>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <h3 class="footer__logo">PureShine</h3>
+                    <p class="footer__tagline">Naturally Beautiful Hair</p>
+                </div>
+                <div class="footer__links">
+                    <div class="footer__section">
+                        <h4 class="footer__title">Quick Links</h4>
+                        <ul class="footer__list">
+                            <li><a href="#home" class="footer__link">Home</a></li>
+                            <li><a href="#about" class="footer__link">About</a></li>
+                            <li><a href="#products" class="footer__link">Products</a></li>
+                            <li><a href="#contact" class="footer__link">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__section">
+                        <h4 class="footer__title">Follow Us</h4>
+                        <div class="footer__social">
+                            <a href="#" class="footer__social-link" target="_blank">Facebook</a>
+                            <a href="#" class="footer__social-link" target="_blank">Instagram</a>
+                            <a href="#" class="footer__social-link" target="_blank">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2025 PureShine Hair Care. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal hidden" id="success-modal">
+        <div class="modal__overlay">
+            <div class="modal__content">
+                <h3 class="modal__title">Message Sent Successfully!</h3>
+                <p class="modal__text">Thank you for contacting us. We'll get back to you within 24 hours.</p>
+                <button class="btn btn--primary modal__close">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
